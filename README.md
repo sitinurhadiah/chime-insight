@@ -11,7 +11,7 @@ A single-page interactive editorial web application presenting an in-depth busin
 
 ## Key Features
 
-* **Editorial Reading Experience:** Pairs *Playfair Display* and *Plus Jakarta Sans* typography with a warm, high-contrast color palette tailored for long-form research reading.
+* **Editorial Reading Experience:** Pairs *Playfair Display* and using *Plus Jakarta Sans* typography with a warm, high-contrast color palette tailored for long-form research reading.
 * **Interactive Citations & Glossary System:**
   * Clickable inline citation chips (`[R1]`, `[R2]`, etc.) that smoothly scroll to and highlight the corresponding entry in the References section[cite: 1].
   * Contextual glossary tooltips defining key financial, regulatory, and technical terms inline[cite: 1].
