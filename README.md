@@ -1,79 +1,79 @@
-# Analisis Bisnis Chime Financial: Strategi, Teknologi, dan Risiko dalam Layanan Keuangan Digital
+# Chime Financial Business Analysis: Strategy, Technology, and Risk in Digital Financial Services
 
 ![React](https://img.shields.io/badge/React-19.0-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-8.3-646CFF?style=flat-square&logo=vite&logoColor=white)
 
-Aplikasi web artikel editorial satu halaman (*single-page editorial web application*) yang menyajikan studi kasus komprehensif mengenai **Chime Financial (2022–2026)**. Proyek ini membedah model bisnis *neobank* non-bank, strategi monetisasi berbasis pembayaran dan platform, pemanfaatan infrastruktur *cloud* dan *Artificial Intelligence*, hingga tantangan kepatuhan regulasi serta perlindungan konsumen di Amerika Serikat.
+A single-page interactive editorial web application presenting an in-depth business case study of **Chime Financial (2022–2026)**. The project examines Chime's non-bank neobank business model, payments- and platform-driven monetization strategy, cloud and Artificial Intelligence infrastructure, financial performance, and regulatory compliance challenges in the United States.
 
 ---
 
-## Sorotan Fitur Aplikasi
+## Key Features
 
-* **Desain Editorial Interaktif:** Mengusung tipografi *Playfair Display* dan *Plus Jakarta Sans* dengan palet warna hangat yang dioptimalkan untuk kenyamanan membaca artikel riset panjang.
-* **Sistem Sitasi & Glosarium Terintegrasi:**
-  * *Inline Citation Chips* (`[R1]`, `[R2]`, dst.) yang dapat diklik untuk melompat langsung dan menyorot (*highlight*) sumber rujukan di bagian Daftar Pustaka[cite: 1].
-  * *Interactive Glossary Terms* yang menampilkan definisi istilah teknis keuangan dan teknologi secara kontekstual[cite: 1].
-* **Navigasi Cerdas & Indikator Progres:** Dilengkapi *top navbar*, *floating Table of Contents (TOC)* yang melacak bagian aktif secara *real-time* menggunakan `IntersectionObserver`, serta bilah progres baca (*scroll progress bar*)[cite: 1].
-* **Visualisasi Data & Arsitektur:** Menampilkan penghitung metrik utama dengan animasi (*animated stats counter*), linimasa perkembangan perusahaan (2012–2026), eksplorasi lapisan arsitektur teknologi, serta ringkasan kinerja kuartalan[cite: 1].
-* **Aksesibilitas (*Reduced Motion*):** Mendukung preferensi sistem `prefers-reduced-motion` untuk menonaktifkan animasi transisi secara otomatis bagi pengguna yang sensitif terhadap gerakan[cite: 1].
-
----
-
-## Ringkasan Materi Kajian
-
-1. **Pendahuluan & Latar Belakang:** Evolusi layanan perbankan digital dan posisi Chime sebagai penyedia rekening harian berbasis aplikasi seluler tanpa kantor cabang[cite: 1].
-2. **Profil & Strategi Bisnis:** Model kemitraan dengan bank berlisensi anggota FDIC (*The Bancorp Bank* dan *Stride Bank*), struktur biaya, serta rencana akuisisi *Central Service Corporation* (CSC)[cite: 1].
-3. **Arsitektur Teknologi & AI:** Pemanfaatan komputasi awan, analitik *streaming*, *Machine Learning* untuk penilaian batas kredit (*SpotMe* & *MyPay*), *Jade Support*, *Amazon Bedrock*, dan sistem inti *ChimeCore*[cite: 1].
-4. **Kinerja Keuangan:** Analisis pertumbuhan *Active Members* (10,9 juta pada Q3 2026), pendapatan kuartalan (US$718 juta), ARPAM, serta pencapaian laba bersih GAAP selama tiga kuartal berturut-turut (Q1–Q3 2026)[cite: 1].
-5. **Capaian & Risiko Regulasi:** Tinjauan kepatuhan hukum (sanksi DFPI California, perintah CFPB terkait pengembalian dana, isu privasi vendor biometrik, dan batasan skema *pass-through deposit insurance* FDIC)[cite: 1].
-6. **Opini, Kesimpulan & Daftar Pustaka:** Sintesis evaluatif bagi manajemen perusahaan dan mitigasi risiko bagi pengguna layanan *fintech*, dilengkapi daftar referensi yang terkelompokkan berdasarkan kategori sumber[cite: 1].
+* **Editorial Reading Experience:** Pairs *Playfair Display* and *Plus Jakarta Sans* typography with a warm, high-contrast color palette tailored for long-form research reading.
+* **Interactive Citations & Glossary System:**
+  * Clickable inline citation chips (`[R1]`, `[R2]`, etc.) that smoothly scroll to and highlight the corresponding entry in the References section[cite: 1].
+  * Contextual glossary tooltips defining key financial, regulatory, and technical terms inline[cite: 1].
+* **Smart Navigation & Reading Progress:** Includes a responsive top navigation bar, a floating Table of Contents (TOC) powered by `IntersectionObserver` to track active sections in real time, and a continuous scroll progress bar[cite: 1].
+* **Data Visualizations & Architecture Explorer:** Features animated key metric counters, an interactive company milestone timeline (2012–2026), an explorable technology architecture breakdown, and quarterly financial summaries[cite: 1].
+* **Accessibility Support:** Respects the system `prefers-reduced-motion` media query to automatically disable transition animations for motion-sensitive users[cite: 1].
 
 ---
 
-## Teknologi yang Digunakan
+## Case Study Overview
 
-* **Framework Utama:** React 19 + TypeScript[cite: 1]
+1. **Introduction:** Overview of digital banking evolution and Chime's positioning as a mobile-first everyday checking provider without physical branches[cite: 1].
+2. **Company Profile & Business Strategy:** Partnership structure with FDIC-insured partner banks (*The Bancorp Bank* and *Stride Bank*), fee-free core banking model, and the planned acquisition of *Central Service Corporation* (CSC)[cite: 1].
+3. **Technology & AI Architecture:** Cloud computing, streaming analytics, Machine Learning models for credit limit underwriting (*SpotMe* and *MyPay*), *Jade Support*, *Amazon Bedrock* call summarization, and the *ChimeCore* ledger platform[cite: 1].
+4. **Financial Performance:** Analysis of Active Members growth (10.9 million in Q3 2026), quarterly revenue (US$718 million, up 32% YoY), ARPAM (US$270), and three consecutive quarters of GAAP net profitability (Q1–Q3 2026)[cite: 1].
+5. **Achievements & Regulatory Risks:** Review of compliance enforcement actions (California DFPI settlement, CFPB refund order), third-party vendor biometric privacy litigation, and the scope and conditions of FDIC pass-through deposit insurance[cite: 1].
+6. **Opinion, Conclusion & References:** Strategic takeaways for management and risk awareness for digital banking consumers, supported by categorized academic, regulatory, and corporate references[cite: 1].
+
+---
+
+## Tech Stack
+
+* **Frontend Framework:** React 19 + TypeScript[cite: 1]
 * **Build Tool:** Vite 8[cite: 1]
 * **Styling:** Tailwind CSS v4 (`@tailwindcss/vite`)[cite: 1]
-* **Ikon:** Lucide React[cite: 1]
+* **Icons:** Lucide React[cite: 1]
 
 ---
 
-## Struktur Direktori
+## Project Structure
 
 ```text
 ├── public/
-│   ├── favicon.png                 # Ikon situs
+│   ├── favicon.png                 # Site icon
 │   └── images/
-│       └── chime-hero.png          # Ilustrasi utama pada bagian Hero
+│       └── chime-hero.png          # Hero section illustration
 ├── src/
 │   ├── components/
-│   │   ├── CitationChip.tsx        # Komponen lencana sitasi interaktif
-│   │   ├── ConclusionAndRefs.tsx   # Bagian Kesimpulan & Daftar Pustaka terfilter
-│   │   ├── EvidenceLink.tsx        # Tautan bukti/referensi eksternal
-│   │   ├── FloatingToc.tsx         # Daftar isi melayang (Table of Contents)
-│   │   ├── HeroSection.tsx         # Bagian pembuka & statistik utama
+│   │   ├── CitationChip.tsx        # Interactive inline citation badge
+│   │   ├── ConclusionAndRefs.tsx   # Conclusion & categorized References section
+│   │   ├── EvidenceLink.tsx        # External reference link component
+│   │   ├── FloatingToc.tsx         # Floating Table of Contents
+│   │   ├── HeroSection.tsx         # Opening hero & animated key statistics
 │   │   ├── KeberhasilanPermasalahanSection.tsx
-│   │   ├── Navbar.tsx              # Navigasi atas & indikator progres baca
-│   │   ├── OpiniSection.tsx        # Bagian analisis opini
-│   │   ├── PembahasanSection.tsx   # Bagian kinerja bisnis & keuangan
-│   │   ├── PendahuluanSection.tsx  # Bagian pendahuluan studi kasus
-│   │   ├── Reveal.tsx              # Wrapper animasi kemunculan elemen
-│   │   ├── TeknologiSection.tsx    # Bagian eksplorasi arsitektur teknologi & AI
-│   │   ├── TeoriSection.tsx        # Bagian profil perusahaan & kerangka strategi
-│   │   └── Term.tsx                # Komponen tooltip istilah glosarium
+│   │   ├── Navbar.tsx              # Top navigation & scroll progress indicator
+│   │   ├── OpiniSection.tsx        # Analytical opinion section
+│   │   ├── PembahasanSection.tsx   # Financial & business performance discussion
+│   │   ├── PendahuluanSection.tsx  # Case study introduction
+│   │   ├── Reveal.tsx              # Scroll reveal animation wrapper
+│   │   ├── TeknologiSection.tsx    # Interactive technology & AI architecture section
+│   │   ├── TeoriSection.tsx        # Company profile & strategic framework
+│   │   └── Term.tsx                # Inline glossary term tooltip
 │   ├── data/
-│   │   ├── caseStudyData.ts        # Data konten utama, metrik, linimasa, dan referensi
-│   │   └── glossary.ts             # Kamus istilah keuangan & teknologi
+│   │   ├── caseStudyData.ts        # Core article data, metrics, timeline, and references
+│   │   └── glossary.ts             # Financial & technical glossary definitions
 │   ├── lib/
-│   │   ├── citationContext.tsx     # State management untuk navigasi sitasi
-│   │   └── richText.tsx            # Parser teks kaya untuk menyisipkan sitasi & istilah
-│   ├── App.tsx                     # Root komponen & pelacakan bagian aktif
-│   ├── index.css                   # Konfigurasi gaya global & tipografi
-│   └── main.tsx                    # Entry point aplikasi
-├── index.html                      # Metadata SEO, Open Graph, dan konfigurasi font
+│   │   ├── citationContext.tsx     # State management for citation navigation
+│   │   └── richText.tsx            # Rich-text parser for inline citations & terms
+│   ├── App.tsx                     # Root component & active section observer
+│   ├── index.css                   # Global styles & typography setup
+│   └── main.tsx                    # Application entry point
+├── index.html                      # SEO metadata, Open Graph tags, and Google Fonts
 ├── package.json
 ├── tsconfig.json
 └── vite.config.ts
