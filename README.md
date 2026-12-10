@@ -10,7 +10,7 @@
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Language](https://img.shields.io/badge/Content-Bahasa_Indonesia-red?style=for-the-badge)
 
-🌐 **Live Site:** [chimeinsight.my.id](https://chimeinsight.my.id/)
+🌐 **Live Site:** chime-insight.vercel.app
 
 *An interactive, editorial-style case study of one of America's leading neobanks.* 📰
 
