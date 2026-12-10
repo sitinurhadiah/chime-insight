@@ -1,79 +1,146 @@
-# Chime Financial Business Analysis: Strategy, Technology, and Risk in Digital Financial Services
+<div align="center">
 
-![React](https://img.shields.io/badge/React-19.0-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-5.x-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-8.3-646CFF?style=flat-square&logo=vite&logoColor=white)
+# 💳 Chime Insight
 
-A single-page interactive editorial web application presenting an in-depth business case study of **Chime Financial (2022–2026)**. The project examines Chime's non-bank neobank business model, payments- and platform-driven monetization strategy, cloud and Artificial Intelligence infrastructure, financial performance, and regulatory compliance challenges in the United States.
+### Business Analysis of Chime Financial: Strategy, Technology, and Risk in Digital Financial Services
 
----
+![React](https://img.shields.io/badge/React-19-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Language](https://img.shields.io/badge/Content-Bahasa_Indonesia-red?style=for-the-badge)
 
-## Key Features
+🌐 **Live Site:** [chimeinsight.my.id](https://chimeinsight.my.id/)
 
-* **Editorial Reading Experience:** Pairs *Playfair Display* and using *Plus Jakarta Sans* typography with a warm, high-contrast color palette tailored for long-form research reading.
-* **Interactive Citations & Glossary System:**
-  * Clickable inline citation chips (`[R1]`, `[R2]`, etc.) that smoothly scroll to and highlight the corresponding entry in the References section[cite: 1].
-  * Contextual glossary tooltips defining key financial, regulatory, and technical terms inline[cite: 1].
-* **Smart Navigation & Reading Progress:** Includes a responsive top navigation bar, a floating Table of Contents (TOC) powered by `IntersectionObserver` to track active sections in real time, and a continuous scroll progress bar[cite: 1].
-* **Data Visualizations & Architecture Explorer:** Features animated key metric counters, an interactive company milestone timeline (2012–2026), an explorable technology architecture breakdown, and quarterly financial summaries[cite: 1].
-* **Accessibility Support:** Respects the system `prefers-reduced-motion` media query to automatically disable transition animations for motion-sensitive users[cite: 1].
+*An interactive, editorial-style case study of one of America's leading neobanks.* 📰
+
+</div>
 
 ---
 
-## Case Study Overview
+## 📖 About
 
-1. **Introduction:** Overview of digital banking evolution and Chime's positioning as a mobile-first everyday checking provider without physical branches[cite: 1].
-2. **Company Profile & Business Strategy:** Partnership structure with FDIC-insured partner banks (*The Bancorp Bank* and *Stride Bank*), fee-free core banking model, and the planned acquisition of *Central Service Corporation* (CSC)[cite: 1].
-3. **Technology & AI Architecture:** Cloud computing, streaming analytics, Machine Learning models for credit limit underwriting (*SpotMe* and *MyPay*), *Jade Support*, *Amazon Bedrock* call summarization, and the *ChimeCore* ledger platform[cite: 1].
-4. **Financial Performance:** Analysis of Active Members growth (10.9 million in Q3 2026), quarterly revenue (US$718 million, up 32% YoY), ARPAM (US$270), and three consecutive quarters of GAAP net profitability (Q1–Q3 2026)[cite: 1].
-5. **Achievements & Regulatory Risks:** Review of compliance enforcement actions (California DFPI settlement, CFPB refund order), third-party vendor biometric privacy litigation, and the scope and conditions of FDIC pass-through deposit insurance[cite: 1].
-6. **Opinion, Conclusion & References:** Strategic takeaways for management and risk awareness for digital banking consumers, supported by categorized academic, regulatory, and corporate references[cite: 1].
+**Chime Insight** is a single-page interactive web application that presents an in-depth business case study of **Chime Financial**, a US-based financial technology company that offers mobile-first banking services through partner banks, without physical branches.
+
+The case study explores Chime's business model, its technology and Artificial Intelligence infrastructure, its financial performance, and the regulatory and compliance challenges it faces in the United States.
+
+> 🇮🇩 **Language note:** All case study content on the website is written in **Bahasa Indonesia**, as it was prepared for an Indonesian university course. This README is in English for wider accessibility.
+
+## 🎓 Academic Project
+
+This project was developed for the **Financial Technology** (*Teknologi Keuangan*) course by:
+
+| 👩‍💻 Authors |
+|---|
+| **Cornelia Gisela Thelova** |
+| **Siti Nur Hadiah** |
 
 ---
 
-## Tech Stack
+## ✨ Features
 
-* **Frontend Framework:** React 19 + TypeScript[cite: 1]
-* **Build Tool:** Vite 8[cite: 1]
-* **Styling:** Tailwind CSS v4 (`@tailwindcss/vite`)[cite: 1]
-* **Icons:** Lucide React[cite: 1]
+- 📰 **Editorial reading experience** — elegant typography (*Playfair Display* & *Plus Jakarta Sans*) with a warm, high-contrast palette designed for long-form reading
+- 🔗 **Interactive citations** — clickable citation chips (`[R1]`, `[R2]`, …) that scroll to and highlight the matching reference
+- 📚 **Inline glossary** — tooltips that explain financial, regulatory, and technical terms on the spot
+- 🧭 **Smart navigation** — sticky navbar, floating table of contents that tracks the active section, and a reading progress bar
+- 📊 **Data visualizations** — animated key metrics, a company milestone timeline, and quarterly financial summaries
+- 🏗️ **Technology architecture explorer** — an interactive breakdown of Chime's cloud, data, and AI stack
+- ♿ **Accessibility** — respects `prefers-reduced-motion` for motion-sensitive users
+- 🔍 **SEO-ready** — meta tags, Open Graph, sitemap, and robots.txt
 
 ---
 
-## Project Structure
+## 🗂️ Case Study Contents
 
-```text
-├── public/
-│   ├── favicon.png                 # Site icon
-│   └── images/
-│       └── chime-hero.png          # Hero section illustration
-├── src/
-│   ├── components/
-│   │   ├── CitationChip.tsx        # Interactive inline citation badge
-│   │   ├── ConclusionAndRefs.tsx   # Conclusion & categorized References section
-│   │   ├── EvidenceLink.tsx        # External reference link component
-│   │   ├── FloatingToc.tsx         # Floating Table of Contents
-│   │   ├── HeroSection.tsx         # Opening hero & animated key statistics
-│   │   ├── KeberhasilanPermasalahanSection.tsx
-│   │   ├── Navbar.tsx              # Top navigation & scroll progress indicator
-│   │   ├── OpiniSection.tsx        # Analytical opinion section
-│   │   ├── PembahasanSection.tsx   # Financial & business performance discussion
-│   │   ├── PendahuluanSection.tsx  # Case study introduction
-│   │   ├── Reveal.tsx              # Scroll reveal animation wrapper
-│   │   ├── TeknologiSection.tsx    # Interactive technology & AI architecture section
-│   │   ├── TeoriSection.tsx        # Company profile & strategic framework
-│   │   └── Term.tsx                # Inline glossary term tooltip
-│   ├── data/
-│   │   ├── caseStudyData.ts        # Core article data, metrics, timeline, and references
-│   │   └── glossary.ts             # Financial & technical glossary definitions
-│   ├── lib/
-│   │   ├── citationContext.tsx     # State management for citation navigation
-│   │   └── richText.tsx            # Rich-text parser for inline citations & terms
-│   ├── App.tsx                     # Root component & active section observer
-│   ├── index.css                   # Global styles & typography setup
-│   └── main.tsx                    # Application entry point
-├── index.html                      # SEO metadata, Open Graph tags, and Google Fonts
-├── package.json
-├── tsconfig.json
+| # | Section | What It Covers |
+|---|---|---|
+| 1️⃣ | 🏁 Introduction | The rise of digital banking and Chime's position as a neobank |
+| 2️⃣ | 🏢 Company Profile & Strategy | Partner-bank model, fee-free core banking, and strategic framework |
+| 3️⃣ | 🤖 Technology & AI | Cloud infrastructure, data analytics, and machine learning in Chime's products |
+| 4️⃣ | 📈 Financial Performance | Member growth, revenue, and profitability analysis |
+| 5️⃣ | ⚖️ Achievements & Risks | Regulatory enforcement, privacy issues, and deposit insurance |
+| 6️⃣ | 💬 Opinion & Conclusion | Strategic takeaways and consumer risk awareness |
+| 7️⃣ | 📑 References | Categorized academic, regulatory, and corporate sources |
+
+---
+
+## 🛠️ Tech Stack
+
+| Category | Technology |
+|---|---|
+| ⚛️ Framework | React 19 + TypeScript |
+| ⚡ Build Tool | Vite |
+| 🎨 Styling | Tailwind CSS v4 |
+| ✨ Icons | Lucide React |
+| ☁️ Hosting | Vercel |
+
+---
+
+## 🚀 Getting Started
+
+### Prerequisites
+- 📦 [Node.js](https://nodejs.org/) 18 or newer
+- npm
+
+### Installation
+
+```bash
+# 1️⃣ Clone the repository
+git clone https://github.com/<your-username>/chime-insight.git
+cd chime-insight
+
+# 2️⃣ Install dependencies
+npm install
+
+# 3️⃣ Run the development server
+npm run dev
+```
+
+Then open 👉 **http://localhost:3000** in your browser.
+
+### Other Commands
+
+```bash
+npm run build     # 🏗️ Build for production
+npm run preview   # 👀 Preview the production build
+npm run lint      # ✅ Type-check the project
+```
+
+---
+
+## 📁 Project Structure
+
+```
+├── 🌍 public/
+│   ├── images/              # Hero illustration
+│   ├── favicon.png          # Site icons
+│   ├── robots.txt
+│   └── sitemap.xml
+├── 📂 src/
+│   ├── 🧩 components/       # Page sections, navbar, TOC, citation & glossary components
+│   ├── 🗃️ data/             # Case study content, metrics, timeline, references, glossary
+│   ├── 🔧 lib/              # Citation state & rich-text parser
+│   ├── App.tsx              # Root component & active-section observer
+│   ├── index.css            # Global styles & typography
+│   └── main.tsx             # Entry point
+├── index.html               # SEO metadata, Open Graph tags, fonts
 └── vite.config.ts
+```
+
+---
+
+## ⚠️ Disclaimer
+
+This website is an **independent academic case study**. It is **not affiliated with, endorsed by, or sponsored by Chime Financial, Inc.** The "Chime" name and related trademarks belong to their respective owners. All data and analysis are compiled from publicly available sources listed in the References section, and nothing on this site constitutes financial advice.
+
+---
+
+## 📜 License
+
+Created for academic purposes. © 2026 Cornelia Gisela Thelova & Siti Nur Hadiah. All rights reserved.
+
+<div align="center">
+
+Made with ❤️ for the Financial Technology course
+
+</div>
